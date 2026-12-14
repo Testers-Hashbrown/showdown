@@ -1,0 +1,12 @@
+export const Pokedex: {[k: string]: ModdedSpeciesData} = {
+	pyrolynx: {
+		num: 9001,
+		name: "Pyrolynx",
+		types: ["Fire", "Electric"],
+		baseStats: {hp: 80, atk: 105, def: 70, spa: 110, spd: 75, spe: 100},
+		abilities: {0: "Blaze", H: "Motor Drive"},
+		heightm: 1.2,
+		weightkg: 38.5,
+		eggGroups: ["Field"],
+	},
+};
